@@ -18,7 +18,6 @@ C-Forge is a collection of projects developed using the C programming language. 
 
 🛠️ Technologies Used
  
-
 👨‍💻 C Programming
 
 -> GCC Compiler
@@ -27,7 +26,3 @@ C-Forge is a collection of projects developed using the C programming language. 
 
 -> Windows CMD Terminal
 
-
-🎯 Repository Goals
-
--> Improve C programming skills.
